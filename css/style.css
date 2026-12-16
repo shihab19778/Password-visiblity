@@ -1,0 +1,27 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    padding: 20px;
+}
+
+.box input[type="password"],
+.box input[type="text"] {
+    width: 360px;
+    height: 52px;
+    font-size: 22px;
+    padding: 8px 14px;
+    outline: 0;
+}
+
+.box i {
+    font-size: 28px;
+    cursor: pointer;
+}
